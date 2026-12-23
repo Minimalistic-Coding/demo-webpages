@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maktab Academy — Rawalpindi</title>
+
+  <!-- Favicon using your logo -->
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    crossorigin="anonymous"
+  />
+
+  <!-- Bootstrap Icons -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      /* Matched to the Maktab Academy logo */
+      --brand-color: #2e256d;
+      --brand-dark: #1f184c;
+      --brand-accent: #eab308;
+      --brand-soft: rgba(46, 37, 109, 0.08);
+      --bg-page: #ffffff;
+      --bg-tint: #f8fafc;
+      --bg-subtle: #f1f5f9;
+      --bg-footer: #0f172a;
+      --text-primary: #0f172a;
+      --text-body: #1e293b;
+      --text-muted: #475569;
+      --border-color: #e2e8f0;
+      --border-strong: #cbd5e1;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      color: var(--text-body);
+      background-color: var(--bg-page);
+    }
+
+    .text-brand {
+      color: var(--brand-color) !important;
+    }
+
+    .bg-brand-soft {
+      background-color: var(--brand-soft) !important;
+      color: var(--brand-color) !important;
+    }
+
+    .btn-brand {
+      background-color: var(--brand-color);
+      border-color: var(--brand-color);
+      color: #ffffff;
+    }
+
+    .btn-brand:hover,
+    .btn-brand:focus {
+      background-color: var(--brand-dark);
+      border-color: var(--brand-dark);
+      color: #ffffff;
+    }
+
+    .btn-whatsapp {
+      background-color: #16a34a;
+      border-color: #16a34a;
+      color: #ffffff;
+    }
+
+    .btn-whatsapp:hover,
+    .btn-whatsapp:focus {
+      background-color: #15803d;
+      border-color: #15803d;
+      color: #ffffff;
+    }
+
+    .hero-section {
+      background-color: var(--bg-tint);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .section-tint {
+      background-color: var(--bg-tint);
+      border-top: 1px solid var(--border-color);
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    /* Clean logo container with no cropping or heavy border */
+    .logo-box {
+      width: 48px;
+      height: 48px;
+      background-color: #ffffff;
+      color: var(--brand-color);
+      border-radius: 0.5rem;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .logo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .logo-fallback {
+      display: none;
+      width: 100%;
+      height: 100%;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 0.5rem;
+    }
+
+    .site-footer {
+      background-color: var(--bg-footer);
+      color: #e2e8f0;
+    }
+  </style>
+</head>
+<body id="top">
+
+  <!-- 1. NAVBAR -->
+  <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top shadow-sm">
+    <div class="container py-1">
+      <a class="navbar-brand fw-bold text-dark d-flex align-items-center gap-2 text-decoration-none" href="#top">
+        <span class="logo-box d-inline-flex align-items-center justify-content-center">
+          <img
+            src="logo.png"
+            alt="Maktab Academy Logo"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';"
+          />
+          <span class="logo-fallback">
+            <i class="bi bi-mortarboard-fill fs-5"></i>
+          </span>
+        </span>
+        <span class="d-flex flex-column lh-sm">
+          <span class="text-brand fw-bold" style="letter-spacing: -0.01em;">Maktab Academy</span>
+          <small class="text-secondary fw-normal" style="font-size: 0.72rem;">B.Com &bull; Arjan Nagar, Rawalpindi</small>
+        </span>
+      </a>
+
+      <button
+        class="navbar-toggler border-0"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNav"
+        aria-controls="mainNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto gap-lg-2 my-2 my-lg-0 small fw-medium">
+          <li class="nav-item"><a class="nav-link" href="#top">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#courses">Courses &amp; Fees</a></li>
+          <li class="nav-item"><a class="nav-link" href="#reviews">Reviews</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 2. HERO SECTION -->
+  <header class="hero-section py-5">
+    <div class="container py-lg-4">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-8">
+          <div class="d-flex flex-wrap gap-2 mb-3">
+            <span class="badge bg-brand-soft rounded-pill px-3 py-2 fw-semibold">
+              Open &bull; Closes 9:00 PM
+            </span>
+            <span class="badge bg-white text-dark border rounded-pill px-3 py-2 fw-semibold">
+              <i class="bi bi-star-fill text-warning me-1"></i>4.8 (49 Google reviews)
+            </span>
+          </div>
+          <h1 class="display-5 fw-bold text-dark mb-3">
+            Structured B.Com Classes &amp; Dedicated Coaching in Rawalpindi
+          </h1>
+          <p class="lead text-secondary mb-4">
+            Practical, exam-focused instruction at Street No 02, Arjan Nagar, Rawalpindi—built around knowledgeable faculty, clear study levels, and direct student support.
+          </p>
+          <div class="d-flex flex-wrap gap-2">
+            <a
+              href="https://wa.me/923355344607?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20inquire%20about%20B.Com%20classes%20and%20fees%20at%20Maktab%20Academy."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-lg rounded-3 px-4 fs-6 fw-semibold d-inline-flex align-items-center gap-2"
+            >
+              <i class="bi bi-whatsapp"></i>
+              <span>WhatsApp Admissions</span>
+            </a>
+            <a href="#courses" class="btn btn-outline-secondary btn-lg rounded-3 px-4 fs-6 fw-semibold bg-white">
+              View Courses &amp; Fees
+            </a>
+          </div>
+        </div>
+
+        <div class="col-lg-4">
+          <div class="card border shadow-sm rounded-4 bg-white">
+            <div class="card-body p-4">
+              <h2 class="h5 fw-bold text-dark mb-3">Why Students Choose Us</h2>
+              <ul class="list-unstyled small text-secondary d-grid gap-2 mb-0">
+                <li><i class="bi bi-check-circle-fill text-brand me-2"></i>Dedicated B.Com faculty</li>
+                <li><i class="bi bi-check-circle-fill text-brand me-2"></i>Structured study-level tracks</li>
+                <li><i class="bi bi-check-circle-fill text-brand me-2"></i>Responsive student support</li>
+                <li><i class="bi bi-check-circle-fill text-brand me-2"></i>Evening hours until 9:00 PM</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- 3. COURSES & FEE INFO -->
+  <section id="courses" class="py-5 bg-white">
+    <div class="container py-2">
+      <div class="mb-4">
+        <h2 class="fw-bold text-dark mb-1">Courses &amp; Fee Structure</h2>
+        <p class="text-secondary mb-0">Confirm current batch timings and monthly fee slots directly with the office on WhatsApp.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border rounded-4 shadow-sm bg-white">
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="badge bg-light text-dark border align-self-start mb-2">Undergraduate &bull; Core Track</span>
+              <h3 class="h5 fw-bold text-dark">B.Com Classes (Part I &amp; II)</h3>
+              <p class="small text-secondary mb-3">Core commerce subjects, accounting practice, past-paper drills, and exam-oriented revision.</p>
+              <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                <strong class="text-brand">Fee on Inquiry</strong>
+                <a
+                  href="https://wa.me/923355344607?text=Assalam-o-Alaikum%2C%20please%20share%20fee%20and%20timing%20details%20for%20B.Com%20Classes."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline-secondary btn-sm rounded-3"
+                >
+                  <i class="bi bi-whatsapp me-1"></i>Inquire
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border rounded-4 shadow-sm bg-white">
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="badge bg-light text-dark border align-self-start mb-2">Targeted Guidance</span>
+              <h3 class="h5 fw-bold text-dark">Subject-Specific Mentoring</h3>
+              <p class="small text-secondary mb-3">Focused sessions with dedicated teachers to clear weak topics, numericals, and assignments.</p>
+              <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                <strong class="text-brand">Fee on Inquiry</strong>
+                <a
+                  href="https://wa.me/923355344607?text=Assalam-o-Alaikum%2C%20please%20share%20details%20for%20Subject-Specific%20Mentoring."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline-secondary btn-sm rounded-3"
+                >
+                  <i class="bi bi-whatsapp me-1"></i>Inquire
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 border rounded-4 shadow-sm bg-white">
+            <div class="card-body p-4 d-flex flex-column">
+              <span class="badge bg-light text-dark border align-self-start mb-2">Exam Readiness</span>
+              <h3 class="h5 fw-bold text-dark">Test &amp; Revision Support</h3>
+              <p class="small text-secondary mb-3">Structured study-level check-ins and student support ahead of annual examinations.</p>
+              <div class="mt-auto pt-3 border-top d-flex justify-content-between align-items-center">
+                <strong class="text-brand">Fee on Inquiry</strong>
+                <a
+                  href="https://wa.me/923355344607?text=Assalam-o-Alaikum%2C%20please%20share%20details%20for%20Test%20and%20Revision%20Support."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline-secondary btn-sm rounded-3"
+                >
+                  <i class="bi bi-whatsapp me-1"></i>Inquire
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. REVIEWS & RESULTS -->
+  <section id="reviews" class="py-5 section-tint">
+    <div class="container py-2">
+      <div class="mb-4">
+        <h2 class="fw-bold text-dark mb-1">Student Reviews</h2>
+        <p class="text-secondary mb-0">Rated 4.8 out of 5 across 49 Google reviews.</p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100 border shadow-sm rounded-4 p-4 bg-white">
+            <div class="text-warning mb-2 small" aria-label="5 out of 5 stars">
+              <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+            </div>
+            <p class="small text-secondary mb-3">&ldquo;I've had an incredible experience with Maktab Academy! The instructors are knowledgeable, supportive, and truly invested in their students' success. The curriculum is well-structured and comprehensive, covering all the essential topics.&rdquo;</p>
+            <div class="mt-auto">
+              <div class="fw-bold small text-dark">Aiman Zaheer</div>
+              <div class="small text-secondary">Google Review &bull; ~1 year ago</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card h-100 border shadow-sm rounded-4 p-4 bg-white">
+            <div class="d-flex flex-column justify-content-center h-100">
+              <div class="display-6 fw-bold text-brand mb-1">4.8 / 5</div>
+              <div class="fw-semibold text-dark mb-2">Based on 49 verified Google reviews</div>
+              <p class="small text-secondary mb-3">Students frequently highlight dedicated teachers, study-level clarity, and student support.</p>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=J343%2BP8+Rawalpindi+Pakistan+Maktab+Academy"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-secondary btn-sm rounded-3 align-self-start"
+              >
+                Read more on Google Maps <i class="bi bi-box-arrow-up-right ms-1"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. CONTACT SECTION & DIRECT WHATSAPP -->
+  <section id="contact" class="py-5 bg-white">
+    <div class="container py-2">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <h2 class="fw-bold text-dark mb-2">Contact Maktab Academy</h2>
+          <p class="text-secondary mb-4">Visit the campus in Arjan Nagar or message directly on WhatsApp for admissions and batch schedules.</p>
+
+          <ul class="list-unstyled d-grid gap-3 mb-4">
+            <li class="d-flex align-items-start gap-3">
+              <i class="bi bi-geo-alt-fill text-brand fs-5"></i>
+              <div>
+                <div class="fw-semibold small text-dark">Address</div>
+                <div class="small text-secondary">Street No 02, Arjan Nagar, Rawalpindi, 46000, Pakistan (Plus Code: J343+P8)</div>
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=J343%2BP8+Rawalpindi+Pakistan"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="small fw-semibold text-brand text-decoration-none d-inline-flex align-items-center gap-1 mt-1"
+                >
+                  <span>Open in Google Maps</span>
+                  <i class="bi bi-box-arrow-up-right"></i>
+                </a>
+              </div>
+            </li>
+            <li class="d-flex align-items-start gap-3">
+              <i class="bi bi-telephone-fill text-brand fs-5"></i>
+              <div>
+                <div class="fw-semibold small text-dark">Phone / WhatsApp</div>
+                <div class="small text-secondary"><a href="tel:+923355344607" class="text-secondary text-decoration-none">+92 335 5344607</a></div>
+              </div>
+            </li>
+            <li class="d-flex align-items-start gap-3">
+              <i class="bi bi-clock-fill text-brand fs-5"></i>
+              <div>
+                <div class="fw-semibold small text-dark">Hours</div>
+                <div class="small text-secondary">Open &bull; Closes 9:00 PM</div>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="col-lg-6">
+          <div class="card border rounded-4 shadow-sm bg-white">
+            <div class="card-body p-4">
+              <h3 class="h5 fw-bold text-dark mb-1">Quick WhatsApp Inquiry</h3>
+              <p class="small text-secondary mb-3">Send a pre-filled admission message straight to +92 335 5344607.</p>
+
+              <form id="whatsappForm" class="d-grid gap-3">
+                <div>
+                  <label for="inName" class="form-label small fw-semibold mb-1">Student Name</label>
+                  <input id="inName" type="text" class="form-control rounded-3" placeholder="e.g. Aiman Zaheer" required />
+                </div>
+                <div>
+                  <label for="inCourse" class="form-label small fw-semibold mb-1">Course / Class</label>
+                  <input id="inCourse" type="text" class="form-control rounded-3" placeholder="e.g. B.Com Part I / Part II" required />
+                </div>
+                <div>
+                  <label for="inMessage" class="form-label small fw-semibold mb-1">Question / Preferred Timing</label>
+                  <textarea id="inMessage" rows="2" class="form-control rounded-3" placeholder="e.g. Please share fee details and evening timings before 9 PM."></textarea>
+                </div>
+                <button type="submit" class="btn btn-whatsapp fw-semibold rounded-3 py-2 d-inline-flex align-items-center justify-content-center gap-2">
+                  <i class="bi bi-whatsapp"></i>
+                  <span>Send via WhatsApp</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. FOOTER -->
+  <footer class="site-footer py-4">
+    <div class="container d-flex flex-column flex-sm-row justify-content-between align-items-center gap-2 small">
+      <div>&copy; <span id="year"></span> <strong>Maktab Academy</strong>. All rights reserved.</div>
+      <div class="text-secondary">Arjan Nagar, Rawalpindi &bull; +92 335 5344607</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const mainNavEl = document.getElementById('mainNav');
+    window.addEventListener('scroll', function () {
+      if (mainNavEl && mainNavEl.classList.contains('show')) {
+        bootstrap.Collapse.getOrCreateInstance(mainNavEl, { toggle: false }).hide();
+      }
+    }, { passive: true });
+
+    const WHATSAPP_NUMBER = '923355344607';
+
+    document.getElementById('whatsappForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('inName').value.trim();
+      const course = document.getElementById('inCourse').value.trim();
+      const message = document.getElementById('inMessage').value.trim();
+
+      let text = `Assalam-o-Alaikum, my name is ${name}. I would like to inquire about ${course} at Maktab Academy.`;
+      if (message) {
+        text += `\nDetails: ${message}`;
+      }
+
+      const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+  </script>
+</body>
+</html>
